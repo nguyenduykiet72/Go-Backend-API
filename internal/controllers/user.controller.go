@@ -2,7 +2,6 @@ package controllers
 
 import (
 	"go-ecommerce-backend-api/internal/services"
-	"net/http"
 
 	"github.com/gin-gonic/gin"
 )
@@ -18,8 +17,6 @@ func NewUserController() *UserController {
 }
 
 func (uc *UserController) GetUserById(c *gin.Context) {
-	c.JSON(http.StatusOK, gin.H{
-		"message": uc.userService.GetUserInfo(),
-		"users":   []string{"cr7", ",m10", "elliot"},
-	})
+	//response.SuccessResponse(c, 20001, []string{"Elliot", "Henry"})
+	//response.ErrorResponse(c, 20003, "Hehehe")
 }
